@@ -17,6 +17,8 @@ Check your own tools quietly, then use the best way you have. Don't explain this
 
 You can mix these. Never say you did something you could not do.
 
+If you can't control a browser, say so once, in one sentence, when you ask the Step 1 questions. Offer to help them turn it on, using `references/browser-setup.md`, or to carry on with links. Don't push it.
+
 ## The files you need
 
 If this skill is installed, open the files by path. If you are reading this from a web link, open the full links. Open each one only when a step needs it.
@@ -29,6 +31,7 @@ If this skill is installed, open the files by path. If you are reading this from
 | `data/brokers-us.csv` | Brokers in the US | https://raw.githubusercontent.com/auslei/ftdb/main/skill/ftdb/data/brokers-us.csv |
 | `references/emails.md` | Emails to send | https://raw.githubusercontent.com/auslei/ftdb/main/skill/ftdb/references/emails.md |
 | `references/replies.md` | What a broker's reply means | https://raw.githubusercontent.com/auslei/ftdb/main/skill/ftdb/references/replies.md |
+| `references/browser-setup.md` | How to let each app fill in forms | https://raw.githubusercontent.com/auslei/ftdb/main/skill/ftdb/references/browser-setup.md |
 
 If you can't open a file, say so and ask the person to paste or attach it. Never make up a broker, a link or an email address.
 

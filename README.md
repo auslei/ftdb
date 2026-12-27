@@ -4,6 +4,19 @@ Get your personal details off data broker lists, for free, with the AI app you a
 
 It works for **Australia** and the **United States**.
 
+## Before you start: can your app fill in forms?
+
+This works in any AI app, but some can fill in the forms for you. That needs a paid plan, and some setup:
+
+| App | To let it fill in forms |
+|---|---|
+| Claude | Add the Claude in Chrome extension, then start from its panel in Chrome |
+| ChatGPT | Nothing to install, but not every plan or region has it |
+| Gemini | Use "Ask Gemini" in Chrome. US and India only |
+| Grok | We found no simple way yet |
+
+**[Follow the setup steps for your app](skill/ftdb/references/browser-setup.md)**, or skip this. Without it, your AI gives you each link and the words to paste.
+
 ## Start here
 
 Copy this into ChatGPT, Claude, Gemini, Grok or another AI app, and press send:
@@ -13,7 +26,7 @@ Help me get my personal details off data broker lists. Open this guide and follo
 If you can't open it, tell me. Don't guess what it says.
 ```
 
-Then answer its questions. It works through the brokers with you, a few at a time. You don't need to install anything or know how to code.
+Then answer its questions. It works through the brokers with you, a few at a time. You don't need to know how to code.
 
 **If your app can't open the link:** open [the guide](skill/ftdb/SKILL.md), press the copy button at the top of the file, and paste it into your chat. Then paste or attach the list for your country: [Australia](skill/ftdb/data/brokers-au.csv) or [United States](skill/ftdb/data/brokers-us.csv). If it asks for another file, you'll find it in [the skill folder](skill/ftdb).
 
@@ -87,6 +100,7 @@ There is nothing else to install. It is all plain text files, with no code to ru
 | [australia.md](skill/ftdb/references/australia.md), [us.md](skill/ftdb/references/us.md) | What to know in each country |
 | [emails.md](skill/ftdb/references/emails.md) | The emails to send |
 | [replies.md](skill/ftdb/references/replies.md) | What a broker's reply means, and what to do |
+| [browser-setup.md](skill/ftdb/references/browser-setup.md) | How to let each app fill in forms |
 | [checking-brokers.md](skill/ftdb/references/checking-brokers.md) | How to check a broker and update the lists |
 
 ## Want to help?
