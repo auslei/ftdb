@@ -1,30 +1,30 @@
 name,website,market,category,opt_out_url,privacy_email,method,priority,notes,source,last_checked
 Acxiom Australia,https://www.acxiom.com,AU,aggregator,https://enterpriseot-privacy.my.onetrust.com/webform/c0a325be-6f68-46be-a0de-e4a750890f7d/237d294b-49ff-4d3c-a728-f4839c8d081b,,form,1,Australian request form.,https://www.acxiom.com/privacy/australia-data-products-privacy-policy/,2026-12-27
-Conexum,https://conexum.com.au,AU,marketing,http://conexum.com.au/privacy/,,email,1,Runs a shared customer data pool. Get the email from their privacy page.,http://conexum.com.au/privacy/,2026-12-27
+Conexum,https://conexum.com.au,AU,marketing,https://conexum.com.au/privacy/#opt-out,consumeroptout@conexum.com.au,email,1,"Runs a shared customer data pool. Post: Consumer Care Officer, Reply Paid 86100, Double Bay NSW 1360.",http://conexum.com.au/privacy/,2026-12-27
 "Cotality (was CoreLogic, RP Data)",https://www.cotality.com/au,AU,property,https://www.cotality.com/au/legal/privacy-policy,,email,1,Write to the privacy officer listed there. Government property records stay public.,"ACCC data firms report, March 2024",2026-12-27
-Data Solutions Australia,https://dsadata.com.au,AU,marketing,,,unknown,1,Opt-out page not found yet.,"ACCC data firms report, March 2024",
-Eight Dragons Digital,,AU,marketing,,,unknown,1,Opt-out page not found yet.,"ACCC data firms report, March 2024",
+Data Solutions Australia,https://dsadata.com.au,AU,marketing,https://dsadata.com.au/privacy/name-removal/,privacy@dsadata.com.au,form,1,"Name removal form. Asks for your email, phone and postal address.",https://dsadata.com.au/privacy/name-removal/,2026-12-27
+Eight Dragons Digital,,AU,marketing,,,unknown,1,"Searched, no website or contact found.","ACCC data firms report, March 2024",2026-12-27
 Equifax Australia (marketing),https://www.equifax.com.au,AU,credit_and_marketing,https://www.donotcontact.com.au,,form,1,"Do Not Contact Register. Marketing only; does not remove your credit file. Post: GPO Box 13294, Brisbane QLD 4001.",https://www.equifax.com.au/privacy,2026-12-27
 Experian Australia (includes illion),https://www.experian.com.au,AU,credit_and_marketing,https://www.experian.com.au/data-and-marketing/consumer-opt-out,,form,1,Stops marketing use only. Does not remove your credit file. illion is now part of Experian.,https://www.experian.com.au/unsubscribe,2026-12-27
 iD4me,https://id4me.me,AU,people_search,https://id4me.biz/removefromdatabase,,form,1,Removes your details from their database.,https://id4me.biz/removefromdatabase,2026-12-27
 LiveRamp Australia,https://liveramp.com.au,AU,advertising,https://liveramp.com/au/privacy,,form,1,Has a form for Australians to opt out or ask for their data. Start from this privacy page.,https://liveramp.com/?p=1041289,2026-12-27
 smrtr,https://smrtr.com.au,AU,aggregator,https://smrtr.com.au/opt-out-form/,,form,1,"Adds you to a do-not-use list, so they keep a small record of you.",https://smrtr.com.au/opt-out-form/,2026-12-27
-Thryv Data (was Sensis),,AU,marketing,,,unknown,1,Opt-out page not found yet.,"ACCC data firms report, March 2024",
-WINR Data,https://www.winrdata.com,AU,identity,,,unknown,1,Opt-out page not found yet.,"ACCC data firms report, March 2024",
-Azira (was Near),https://azira.com,AU,location,,,unknown,2,Opt-out page not found yet.,"ACCC data firms report, March 2024",
-Datametric,,AU,analytics,,,unknown,2,Opt-out page not found yet.,"ACCC data firms report, March 2024",
+Thryv Data (was Sensis),https://www.data.thryv.com.au,AU,marketing,,thryvdata@thryv.com,email,1,"General email, not a privacy one. No opt-out page found. Ask them to pass it to their privacy officer.",https://www.data.thryv.com.au/consumer-plus-data-licensing,2026-12-27
+WINR Data,https://www.winrdata.com,AU,identity,https://privacy.winrcorp.com/,privacy@winrdata.com,form,1,"Post: 56 Berry Street, North Sydney NSW 2060.",https://www.winrdata.com/privacy-policy/,2026-12-27
+Azira (was Near),https://azira.com,AU,location,https://azira.com/privacy-policy,privacy@azira.com,form,2,The rights form is linked from this page.,https://azira.com/privacy-policy,2026-12-27
+Datametric,,AU,analytics,,,unknown,2,"Searched, no website or contact found.","ACCC data firms report, March 2024",2026-12-27
 Domain Group (Pricefinder),https://www.domain.com.au,AU,property,https://www.domain.com.au/group/privacy-policy/,,email,2,Get the contact from the privacy policy.,"ACCC data firms report, March 2024",2026-12-27
-Eyeota Australia (Dun & Bradstreet),https://www.eyeota.com,AU,advertising,,,unknown,2,Opt-out page not found yet.,"ACCC data firms report, March 2024",
-Nielsen Australia,https://www.nielsen.com,AU,marketing,,,unknown,2,Opt-out page not found yet.,"ACCC data firms report, March 2024",
-PropTrack (REA Group),https://www.proptrack.com.au,AU,property,,,unknown,2,Opt-out page not found yet.,"ACCC data firms report, March 2024",
+Eyeota Australia (Dun & Bradstreet),https://www.eyeota.com,AU,advertising,https://www.eyeota.com/opt-out,,form,2,Do this in each browser and device you use.,https://www.eyeota.com/opt-out,2026-12-27
+Nielsen Australia,https://www.nielsen.com,AU,marketing,,privacy.department@nielsen.com,email,2,Global privacy email. No Australian opt-out page found.,https://nielsen.com/eu/en/legal/privacy-statement/nielsen-marketing-cloud-privacy-notice/,2026-12-27
+PropTrack (REA Group),https://www.proptrack.com.au,AU,property,https://about.realestate.com.au/privacy/,,email,2,Covered by the REA Group privacy page. Get the contact from there.,https://www.proptrack.com.au/,2026-12-27
 Quantium (Woolworths),https://quantium.com,AU,analytics,https://quantium.com/privacy,,email,2,Says it works on data without names and does not sell personal details. Privacy officer is listed there.,https://quantium.com/privacy,2026-12-27
 ReachTEL (Equifax),https://www.equifax.com.au/reachtel,AU,marketing,https://www.equifax.com.au/reachtel/do-not-call,,form,2,Phone polls and calls.,https://www.equifax.com.au/reachtel/privacy,2026-12-27
-Reverse Australia,https://www.reverseaustralia.com,AU,people_search,,,unknown,2,Reverse phone lookup. Opt-out page not found yet.,https://www.optery.com/data-brokers/reverseaustralia-2/,
+Reverse Australia,https://www.reverseaustralia.com,AU,people_search,,,unknown,2,"Reverse phone lookup. Searched, no official removal page found. Try the contact link on the site.",https://www.optery.com/data-brokers/reverseaustralia-2/,2026-12-27
 White Pages Australia (Thryv),https://www.whitepages.com.au,AU,people_search,,,other,2,Ask your phone company for an unlisted (silent) number.,"ACCC data firms report, March 2024",
-Adobe Audience Marketplace,https://www.adobe.com,AU,advertising,,,unknown,3,Opt-out page not found yet.,"ACCC data firms report, March 2024",
-Circana,https://www.circana.com,AU,marketing,,,unknown,3,Opt-out page not found yet.,"ACCC data firms report, March 2024",
-Lexer,https://www.lexer.io,AU,marketing,,,unknown,3,Opt-out page not found yet.,"ACCC data firms report, March 2024",
-Xandr (Microsoft),,AU,advertising,,,unknown,3,Opt-out page not found yet.,"ACCC data firms report, March 2024",
+Adobe Audience Marketplace,https://www.adobe.com,AU,advertising,https://www.adobe.com/au/privacy/opt-out.html,,form,3,Do this in each browser you use.,https://www.adobe.com/au/privacy/opt-out.html,2026-12-27
+Circana,https://www.circana.com,AU,marketing,,privacy@circana.com,email,3,,https://survey.iriworldwide.com/ConsumptionApp/js/app/views/about.html,2026-12-27
+Lexer,https://www.lexer.io,AU,marketing,https://www.lexer.io/about-us/contact-us,,form,3,"No opt-out page found. This is the general contact form. Lexer mostly holds data for shops, so ask the shop too.",https://lexer.io/legal,2026-12-27
+Xandr (Microsoft),,AU,advertising,https://about.ads.microsoft.com/solutions/xandr/platform-privacy-policy,,form,3,"Says it does not hold names or emails, so you need your ad ID. Opt-out may not be open to Australians.",https://about.ads.microsoft.com/en/forms/opt-out-personalized-ads-sales-sharing,2026-12-27
 Acxiom,https://acxiom.com,US,aggregator,https://isapps.acxiom.com/optout/optout.aspx,consumeradvo@acxiom.com,form,1,,thumpersecure/opt-out-manual-2026 (Nov 2026),
 Addresses.com,https://addresses.com,US,people_search,https://www.addresses.com/optout,,form,1,Confirm by email.,thumpersecure/opt-out-manual-2026 (Nov 2026),
 BeenVerified,https://beenverified.com,US,people_search,https://www.beenverified.com/app/optout/search,,form,1,Confirm by email.,thumpersecure/opt-out-manual-2026 (Nov 2026),
