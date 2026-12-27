@@ -14,3 +14,24 @@ An agent skill to get yourself off data broker lists.
 
 This makes `ftdb.sqlite`, with two tables: `brokers` and `requests`.
 The database stays on your machine. Git ignores it, so your requests are never pushed.
+
+## Broker list
+
+The list is in `data/brokers.csv`. Edit it there, then run `init_db.py` again.
+
+- `market`: `AU` or `US`. This is the list the broker came from, not where its office is.
+- `method`: `form`, `captcha_form`, `email`, `other`, or `unknown` (opt-out page not found yet).
+- `priority`: 1 = do first, 3 = do last.
+- `last_checked`: the day we looked at the broker's opt-out details. Blank means not checked yet.
+
+`captcha_form` is only set where the source list mentions a captcha. Others may have one too.
+
+## Your rights
+
+- **Australia:** the Privacy Act has no general right to make a company delete your data. You can ask to see it, ask to fix it, and opt out of direct marketing. Complaints go to the OAIC.
+- **US:** rights depend on the state. California residents can use DROP, a free state service that sends one delete request to all registered brokers.
+
+## Sources
+
+- US: [opt-out-manual-2026](https://github.com/thumpersecure/opt-out-manual-2026) (public domain).
+- Australia: the ACCC's March 2024 report on data firms, plus each company's own privacy page.

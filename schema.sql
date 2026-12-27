@@ -2,15 +2,19 @@ PRAGMA foreign_keys = ON;
 
 CREATE TABLE IF NOT EXISTS brokers (
   id INTEGER PRIMARY KEY,
-  name TEXT NOT NULL UNIQUE,
+  name TEXT NOT NULL,
   website TEXT,
-  country TEXT,
+  market TEXT NOT NULL CHECK (market IN ('AU','US')),
+  category TEXT,
   opt_out_url TEXT,
   privacy_email TEXT,
   method TEXT NOT NULL DEFAULT 'unknown'
-    CHECK (method IN ('unknown','form','captcha_form','email')),
+    CHECK (method IN ('unknown','form','captcha_form','email','other')),
+  priority INTEGER NOT NULL DEFAULT 2 CHECK (priority IN (1,2,3)),
   notes TEXT,
-  last_checked TEXT
+  source TEXT,
+  last_checked TEXT,
+  UNIQUE (name, market)
 );
 
 CREATE TABLE IF NOT EXISTS requests (
