@@ -1,47 +1,57 @@
 # ftdb
 
-An agent skill to get yourself off data broker lists.
+Get your personal details off data broker lists, for free, with the AI app you already use.
 
-## Plan
+Data brokers collect your name, phone number, address and habits, then sell them. You can ask them to stop, but there are many of them and each one is slow and boring. This lets your AI do the boring part.
 
-1. Form: the agent fills in the broker's removal form in a browser.
-2. Form with a captcha: the agent logs the broker, tells you, and sends the broker a complaint.
-3. Everything else: the agent sends a formal removal email.
+It works for **Australia** and the **United States**.
 
-## Set up
+## Start here (any AI app)
 
-    python init_db.py
+1. Open [start-here.txt](start-here.txt) and copy all of it.
+2. Paste it into ChatGPT, Claude, Gemini or Grok, and press send.
+3. Answer its questions. It does the rest with you, a few brokers at a time.
 
-This makes `ftdb.sqlite`, with two tables: `brokers` and `requests`.
-The database stays on your machine. Git ignores it, so your requests are never pushed.
+You don't need to install anything or know how to code.
 
-## Broker list
+## What your AI can do for you
 
-The list is in `data/brokers.csv`. Edit it there, then run `init_db.py` again.
+| Your app can... | What happens |
+|---|---|
+| Use a web browser | It fills in the forms. You do any "prove you are human" checks |
+| Connect to your email | It writes the emails for you to check and send |
+| Only chat | It gives you each link and the words to paste |
 
-- `market`: `AU` or `US`. This is the list the broker came from, not where its office is.
-- `method`: `form`, `captcha_form`, `email`, `other`, or `unknown` (opt-out page not found yet).
-- `priority`: 1 = do first, 3 = do last.
-- `last_checked`: the day we looked at the broker's opt-out details. Blank means not checked yet.
+What you get depends on your app, your plan and your country.
 
-`captcha_form` is only set where the source list mentions a captcha. Others may have one too.
+## If your app has skills
 
-## Emails
+Some apps let you add a skill, so you don't have to paste the guide each time. Download [downloads/ftdb.zip](downloads/ftdb.zip) and add it in your app's skills page. Then say: **"Get me off data broker lists."**
 
-Templates are in `emails/`. Fill in the parts in `{{double brackets}}` and delete any line you don't need.
+## What it will never do
 
-- `australia.md`: for brokers in the `AU` list.
-- `us.md`: for brokers in the `US` list.
-- `captcha_complaint.md`: goes to the broker, not the captcha company. For `{{regulator}}`, use the OAIC in Australia, or your state attorney general in the US.
+- Ask for your ID, birth date, passwords or bank details.
+- Pay for anything. Opting out is free.
+- Send anything before you say yes.
+- Get past a "prove you are human" check.
+- Tell you that you are deleted when all it knows is what the broker said.
 
-Only send details the broker is likely to have already. Never send ID in the first email.
+## Your privacy
 
-## Your rights
+This project does not collect anything. Your details stay in your chat with your AI app, and go only to the brokers you choose. Your AI company can see what you type, as with any chat.
 
-- **Australia:** the Privacy Act has no general right to make a company delete your data. You can ask to see it, ask to fix it, and opt out of direct marketing. Complaints go to the OAIC.
-- **US:** rights depend on the state. California residents can use DROP, a free state service that sends one delete request to all registered brokers.
+Please don't post your personal details in this project's issues or comments.
 
-## Sources
+## Good to know
 
-- US: [opt-out-manual-2026](https://github.com/thumpersecure/opt-out-manual-2026) (public domain).
-- Australia: the ACCC's March 2024 report on data firms, plus each company's own privacy page.
+- Some brokers will ignore you or say no. The guide tells you what to do next.
+- Your details can come back. Check again every 3 months.
+- This is general help, not legal advice.
+
+## Want to help?
+
+Tell us about a broker we missed, or a link that no longer works.
+
+The full list is in `data/brokers.csv`. The short lists people use are chosen in `build.py`. After a change, run `python build.py` to remake the files people download. `init_db.py` loads the full list into a local database, for people who want to track requests that way.
+
+The US list started from [opt-out-manual-2026](https://github.com/thumpersecure/opt-out-manual-2026) (public domain). The Australian list started from the ACCC's March 2024 report on data firms, plus each company's own privacy page.
