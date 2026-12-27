@@ -38,6 +38,12 @@ You can ask brokers to stop, and it costs nothing. But there are hundreds of the
 
 An AI app can do most of the same boring work. It needs two things: a clear process to follow, and a good list of who to contact. This project is those two things, open for anyone to use, check and improve.
 
+## Who it's for
+
+People who already pay for an AI app and aren't technical. If you can copy and paste, you can use this.
+
+That's why there is no code here, on purpose. It is one short prompt, a guide written in plain English, and a list of brokers. You can read all of it before you use it. If you'd like to help, please keep it that way.
+
 ## How it works
 
 1. **It asks for a few details:** your name, email, town and state, and your phone number if you want that removed too.
