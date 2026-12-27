@@ -1,10 +1,42 @@
+<div align="center">
+
 # ftdb
 
-Get your personal details off data broker lists, for free, with the AI app you already use.
+### Get your personal details off data broker lists, with the AI app you already use.
 
-It works for **Australia** and the **United States**.
+Free. One prompt to paste. No code.
 
-## Before you start: can your app fill in forms?
+![Australia and United States](https://img.shields.io/badge/covers-Australia_%7C_United_States-1f6feb) ![Still being tested](https://img.shields.io/badge/status-still_being_tested-d97706) [![MIT licence](https://img.shields.io/badge/licence-MIT-2da44e)](LICENSE)
+
+**[Start here](#start-here)** · **[How it works](#how-it-works)** · **[Set up your app](skill/ftdb/references/browser-setup.md)** · **[Help out](#want-to-help)**
+
+</div>
+
+---
+
+## Start here
+
+Copy this into ChatGPT, Claude, Gemini, Grok or another AI app, and press send:
+
+```text
+Help me get my personal details off data broker lists. Open this guide and follow it, starting at Step 1:
+https://raw.githubusercontent.com/auslei/ftdb/main/skill/ftdb/SKILL.md
+If you can't open it, tell me. Don't guess what it says.
+```
+
+Then answer its questions. It works through the brokers with you, a few at a time. You don't need to know how to code.
+
+**If your app can't open the link:** open [the guide](skill/ftdb/SKILL.md), press the copy button at the top of the file, and paste it into your chat. Then paste or attach the list for your country: [Australia](skill/ftdb/data/brokers-au.csv) or [United States](skill/ftdb/data/brokers-us.csv). If it asks for another file, you'll find it in [the skill folder](skill/ftdb).
+
+<div align="center">
+
+<img src="docs/images/progress.png" width="440" alt="A progress table titled My progress. It lists five Australian brokers, iD4me, Experian, Conexum, Data Solutions Australia and List Factory. Each is marked as sent on 27 December 2026, with what happens next, such as a reply due by 26 January 2027.">
+
+*Part of the progress table from a real run in Australia.*
+
+</div>
+
+## Can your app fill in the forms for you?
 
 This works in any AI app, but some can fill in the forms for you. That needs a paid plan, and some setup:
 
@@ -16,19 +48,6 @@ This works in any AI app, but some can fill in the forms for you. That needs a p
 | Grok | We found no simple way yet |
 
 **[Follow the setup steps for your app](skill/ftdb/references/browser-setup.md)**, or skip this. Without it, your AI gives you each link and the words to paste.
-
-## Start here
-
-Copy this into ChatGPT, Claude, Gemini, Grok or another AI app, and press send:
-
-```text
-Help me get my personal details off data broker lists. Open this guide and follow it, starting at Step 1: https://raw.githubusercontent.com/auslei/ftdb/main/skill/ftdb/SKILL.md
-If you can't open it, tell me. Don't guess what it says.
-```
-
-Then answer its questions. It works through the brokers with you, a few at a time. You don't need to know how to code.
-
-**If your app can't open the link:** open [the guide](skill/ftdb/SKILL.md), press the copy button at the top of the file, and paste it into your chat. Then paste or attach the list for your country: [Australia](skill/ftdb/data/brokers-au.csv) or [United States](skill/ftdb/data/brokers-us.csv). If it asks for another file, you'll find it in [the skill folder](skill/ftdb).
 
 ## Why this exists
 
@@ -46,11 +65,23 @@ That's why there is no code here, on purpose. It is one short prompt, a guide wr
 
 ## How it works
 
-1. **It asks for a few details:** your name, email, town and state, and your phone number if you want that removed too.
-2. **It checks where you are listed,** so you don't give your details to sites that have never heard of you.
-3. **It shows you a plan** for up to 5 brokers and waits for your yes.
-4. **It makes the requests,** by form or by email.
-5. **It keeps track** of who has replied, and tells you what to do next.
+```mermaid
+flowchart LR
+    A["You paste<br>the prompt"] --> B["AI finds where<br>you are listed"]
+    B --> C["AI shows<br>a plan"]
+    C --> D["You<br>say yes"]
+    D --> E["AI fills in forms,<br>writes emails"]
+    E --> F["AI tracks<br>replies"]
+    E <-- "if needed" --> G["You do captchas<br>and consent boxes"]
+    F -- "next 5 brokers" --> C
+
+    classDef you fill:#fde68a,stroke:#b45309,color:#1f2937
+    classDef ai fill:#dbeafe,stroke:#1d4ed8,color:#1f2937
+    class A,D,G you
+    class B,C,E,F ai
+```
+
+**Yellow is you. Blue is your AI.** It only asks for your name, email, town and state, and your phone number if you want that removed too. It won't send a request to a people-search site that doesn't list you. Marketing companies can't be checked that way, so you choose whether to write to them.
 
 ### It's semi-automatic: stay nearby
 
