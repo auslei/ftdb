@@ -86,6 +86,7 @@ For each broker:
 
 - **Form:** open the link from the list. Check that you are on the exact site in the list, the company's own site, or a form service it links to. Check that the page is for opting out or privacy, not a sign-up or free trial. Fill in only what is required. Then submit, if the person said yes to this group.
 - **Captcha or "prove you are human":** stop. Ask the person to do that bit, then carry on. Never try to get past it yourself. If they can't use a captcha, or it keeps failing, use the captcha email in `references/emails.md`. If the list has no email address for that broker, look for one on its privacy page. If there is none, mark it "stuck".
+- **Terms or consent boxes:** stop. Say in one sentence what the person would be agreeing to, and let them decide. Never tick a box that signs them up for marketing. If they say no and the form needs it, use email or skip that broker.
 - **Email:** use the right text from `references/emails.md`. Draft it, or send it if the person said yes to sending.
 - **Page is gone or has changed:** look for "Do Not Sell", "Privacy" or "Opt out" at the bottom of the company's own site. If you can't find it, mark it "stuck" and move on.
 
