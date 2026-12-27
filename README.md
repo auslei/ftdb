@@ -90,6 +90,7 @@ Your AI does most of the boring work, but it will stop and ask for you. Expect t
 - **Say yes to each plan** before anything is sent.
 - **Do the "prove you are human" checks** (captchas).
 - **Agree to terms or consent boxes** on a broker's form. Read them first. It's your choice, and you can skip that broker.
+- **Type in a birth date yourself,** for the few brokers that require one. Check the web address first, because fake copies of these sites exist. Never put your birth date in the chat. You can also skip that broker.
 - **Allow your AI app to use a website,** if the app asks.
 - **Click confirmation links** that brokers email to you, or answer a call from the few that verify by phone.
 - **Come back later** to check replies. Some brokers take weeks.
