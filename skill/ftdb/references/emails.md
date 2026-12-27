@@ -1,6 +1,6 @@
 # Emails
 
-Fill in the parts in [brackets]. Delete any line that doesn't apply. Leave out the phone line unless the person agreed to share it. Send from the email address the broker is most likely to have, if they know which one.
+Fill in the parts in [brackets]. Delete any line that doesn't apply. Leave out the phone line unless the person agreed to share it. If the broker's `notes` ask for something else, add a line for it. Send from the email address the broker is most likely to have, if they know which one.
 
 ## Australia: removal email
 
@@ -18,6 +18,7 @@ I am writing to [broker] about the personal information you hold about me. I mak
 You can find my records with these details:
 
 Name: [full name]
+Also listed as: [old or other name]
 Email: [email]
 Suburb and state: [suburb, state]
 Phone: [phone]
@@ -47,6 +48,7 @@ I live in [state]. Please treat this as a request under any privacy law that app
 You can find my records with these details:
 
 Name: [full name]
+Also listed as: [old or other name]
 Email: [email]
 City and state: [city, state]
 Phone: [phone]
@@ -74,6 +76,7 @@ You hold and trade information about people who never asked you to. Getting out 
 Please accept this email as my request to opt out and to delete my personal information. Please also offer a way to opt out that has no captcha.
 
 Name: [full name]
+Also listed as: [old or other name]
 Email: [email]
 Suburb or city, and state: [place]
 
